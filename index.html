@@ -96,13 +96,21 @@ section{padding:84px 0}
 .final .btn{background:var(--amber);color:var(--ink)}
 footer{padding:44px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.ggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+.gcard{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.gcard img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.gmeta{padding:16px 18px}.gno{color:var(--amber);font-weight:700;letter-spacing:.12em;font-size:.8rem}
+.gmeta h3{margin:4px 0}.gstars{color:#c9973f;letter-spacing:3px;margin:2px 0}
+.gship,.greview{color:var(--muted);margin:2px 0;font-size:.95rem}
+.featured-shot{border-radius:20px;overflow:hidden}.featured-shot img{width:100%}
+@media(max-width:860px){.ggrid{grid-template-columns:1fr}}
 @media(max-width:860px){.hero,.story{grid-template-columns:1fr}.grid,.gallery{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.links{display:none}section{padding:56px 0}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><nav>
 <a class="logo" href="#" style="text-decoration:none">Western Berks <span>Woodworks</span></a>
-<div class="links"><a href="#racks">Wall Racks</a><a href="#story">The Craft</a><a href="#commissions">Commissions</a><a href="#faq">FAQ</a><a href="#quote">Get a Quote</a></div>
+<div class="links"><a href="#racks">Wall Racks</a><a href="#story">The Craft</a><a href="#commissions">Commissions</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a href="#quote">Get a Quote</a></div>
 <a class="btn" href="sms:+14845091154">Text the Shop</a>
 </nav></div></header>
 
@@ -172,6 +180,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <figure><img src="https://western-berks-woodworks.netlify.app/images/river-table-real.jpg" alt="Handmade walnut live-edge river table commission in Pennsylvania"><figcaption>Walnut River Tables</figcaption></figure>
 <figure><img src="https://western-berks-woodworks.netlify.app/images/walnut-tv-console-floating-installed.jpg" alt="Floating walnut TV console with spalted beech drawers, custom built and installed in Berks County PA"><figcaption>Floating Walnut Consoles</figcaption></figure>
 <figure><img src="https://western-berks-woodworks.netlify.app/images/walnut-drawer-cabinet-1.jpg" alt="Custom walnut drawer cabinet handmade by Western Berks Woodworks"><figcaption>Walnut Drawer Cabinets</figcaption></figure>
+</div></div></section>
+
+<!-- GALLERY: add new numbered pieces in gallery.json and as .gcard blocks below -->
+
+<section id="gallery" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">The Gallery</p>
+<h2>Every rack, numbered.</h2>
+<p>Each piece is signed, numbered, and photographed before it ships. New builds are added here as they are made — with the city each one shipped to and the owner's review.</p></div>
+<figure class="featured-shot"><img src="https://western-berks-woodworks.netlify.app/images/branded-featured.jpg" alt="8-hook walnut wall rack closed on an entryway wall, Western Berks Woodworks branded photo signed C. Binkley"></figure>
+<div class="ggrid">
+<article class="gcard"><img src="https://western-berks-woodworks.netlify.app/images/gallery/rack-01.jpg" alt="In the shop, before finish — handmade walnut wall rack by Western Berks Woodworks" loading="lazy"><div class="gmeta"><span class="gno">No. 001</span><h3>In the shop, before finish</h3><p class="gstars" aria-label="Five star rating">★★★★★</p><p class="gship">Shipped to: <em>city coming soon</em></p><p class="greview">Review coming soon.</p></div></article>
+<article class="gcard"><img src="https://western-berks-woodworks.netlify.app/images/gallery/rack-02.jpg" alt="4-Hook Walnut — handmade walnut wall rack by Western Berks Woodworks" loading="lazy"><div class="gmeta"><span class="gno">No. 002</span><h3>4-Hook Walnut</h3><p class="gstars" aria-label="Five star rating">★★★★★</p><p class="gship">Shipped to: <em>city coming soon</em></p><p class="greview">Review coming soon.</p></div></article>
+<article class="gcard"><img src="https://western-berks-woodworks.netlify.app/images/gallery/rack-03.jpg" alt="4-Hook, fresh off the bench — handmade walnut wall rack by Western Berks Woodworks" loading="lazy"><div class="gmeta"><span class="gno">No. 003</span><h3>4-Hook, fresh off the bench</h3><p class="gstars" aria-label="Five star rating">★★★★★</p><p class="gship">Shipped to: <em>city coming soon</em></p><p class="greview">Review coming soon.</p></div></article>
+<article class="gcard"><img src="https://western-berks-woodworks.netlify.app/images/gallery/rack-04.jpg" alt="How the hooks flip — handmade walnut wall rack by Western Berks Woodworks" loading="lazy"><div class="gmeta"><span class="gno">No. 004</span><h3>How the hooks flip</h3><p class="gstars" aria-label="Five star rating">★★★★★</p><p class="gship">Shipped to: <em>city coming soon</em></p><p class="greview">Review coming soon.</p></div></article>
+<article class="gcard"><img src="https://western-berks-woodworks.netlify.app/images/gallery/rack-05.jpg" alt="Every rack is handmade — handmade walnut wall rack by Western Berks Woodworks" loading="lazy"><div class="gmeta"><span class="gno">No. 005</span><h3>Every rack is handmade</h3><p class="gstars" aria-label="Five star rating">★★★★★</p><p class="gship">Shipped to: <em>city coming soon</em></p><p class="greview">Review coming soon.</p></div></article>
+<article class="gcard"><img src="https://western-berks-woodworks.netlify.app/images/gallery/rack-06.jpg" alt="4-Hook, light walnut — handmade walnut wall rack by Western Berks Woodworks" loading="lazy"><div class="gmeta"><span class="gno">No. 006</span><h3>4-Hook, light walnut</h3><p class="gstars" aria-label="Five star rating">★★★★★</p><p class="gship">Shipped to: <em>city coming soon</em></p><p class="greview">Review coming soon.</p></div></article>
+<article class="gcard"><img src="https://western-berks-woodworks.netlify.app/images/gallery/rack-07.jpg" alt="4-Hook in the shop — handmade walnut wall rack by Western Berks Woodworks" loading="lazy"><div class="gmeta"><span class="gno">No. 007</span><h3>4-Hook in the shop</h3><p class="gstars" aria-label="Five star rating">★★★★★</p><p class="gship">Shipped to: <em>city coming soon</em></p><p class="greview">Review coming soon.</p></div></article>
+<article class="gcard"><img src="https://western-berks-woodworks.netlify.app/images/gallery/rack-08.jpg" alt="8-Hook & double-row — handmade walnut wall rack by Western Berks Woodworks" loading="lazy"><div class="gmeta"><span class="gno">No. 008</span><h3>8-Hook & double-row</h3><p class="gstars" aria-label="Five star rating">★★★★★</p><p class="gship">Shipped to: <em>city coming soon</em></p><p class="greview">Review coming soon.</p></div></article>
+<article class="gcard"><img src="https://western-berks-woodworks.netlify.app/images/gallery/rack-09.jpg" alt="Installed at home — handmade walnut wall rack by Western Berks Woodworks" loading="lazy"><div class="gmeta"><span class="gno">No. 009</span><h3>Installed at home</h3><p class="gstars" aria-label="Five star rating">★★★★★</p><p class="gship">Shipped to: <em>city coming soon</em></p><p class="greview">Review coming soon.</p></div></article>
+<article class="gcard"><img src="https://western-berks-woodworks.netlify.app/images/gallery/rack-10.jpg" alt="Double-Row Walnut & Elm — handmade walnut wall rack by Western Berks Woodworks" loading="lazy"><div class="gmeta"><span class="gno">No. 010</span><h3>Double-Row Walnut & Elm</h3><p class="gstars" aria-label="Five star rating">★★★★★</p><p class="gship">Shipped to: <em>city coming soon</em></p><p class="greview">Review coming soon.</p></div></article>
 </div></div></section>
 
 <section id="faq" class="faq" style="padding-top:0"><div class="wrap">
