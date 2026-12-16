@@ -102,7 +102,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <body>
 <header><div class="wrap"><nav>
 <a class="logo" href="#" style="text-decoration:none">Western Berks <span>Woodworks</span></a>
-<div class="links"><a href="#racks">Wall Racks</a><a href="#story">The Craft</a><a href="#commissions">Commissions</a><a href="#faq">FAQ</a></div>
+<div class="links"><a href="#racks">Wall Racks</a><a href="#story">The Craft</a><a href="#commissions">Commissions</a><a href="#faq">FAQ</a><a href="#quote">Get a Quote</a></div>
 <a class="btn" href="sms:+14845091154">Text the Shop</a>
 </nav></div></header>
 
@@ -180,6 +180,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <details><summary>How do I order?</summary><p>Text <a href="sms:+14845091154">484-509-1154</a> or email <a href="mailto:cbinkley54@gmail.com">cbinkley54@gmail.com</a> with the style you want. Racks are built to order and you approve a photo of your finished piece before it ships.</p></details>
 </div></section>
 
+<section id="quote" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">Free Design Consult</p><h2>Tell the shop what you are picturing</h2>
+<p>Pick a piece, add a few details, and send it straight to the maker by text or email. No account, no spam — a real reply from Robesonia.</p></div>
+<form id="qform" style="display:grid;gap:14px;max-width:640px">
+<label>Piece <select id="qpiece" style="width:100%;padding:13px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit">
+<option>4-Hook Walnut Wall Rack</option><option>8-Hook Walnut Wall Rack</option><option>Double-Row Walnut &amp; Elm Rack</option>
+<option>Custom table</option><option>Floating console / cabinet</option><option>Shelves</option><option>Kitchen cabinets / countertops</option><option>Something else</option></select></label>
+<label>Details <textarea id="qdetails" rows="4" placeholder="Size, wood, timeline, where it will live..." style="width:100%;padding:13px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit"></textarea></label>
+<div class="cta"><button class="btn" type="submit">Text It to the Shop</button><button class="btn light" type="button" id="qemail">Email Instead</button></div>
+</form>
+<script>
+function qmsg(){return "Hi, I'm interested in: "+document.getElementById('qpiece').value+". "+document.getElementById('qdetails').value}
+document.getElementById('qform').addEventListener('submit',function(e){e.preventDefault();location.href='sms:+14845091154?&body='+encodeURIComponent(qmsg())});
+document.getElementById('qemail').addEventListener('click',function(){location.href='mailto:cbinkley54@gmail.com?subject='+encodeURIComponent('Western Berks Woodworks inquiry')+'&body='+encodeURIComponent(qmsg())});
+</script>
+</div></section>
+
+<section id="areas" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">Service Area</p><h2>Built in Robesonia, delivered across Berks County</h2>
+<p>Custom furniture and commissions for Robesonia, Womelsdorf, Sinking Spring, Wyomissing, West Reading, Reading, Shillington, Fleetwood, Hamburg, Birdsboro, Kutztown, and Lancaster, PA. Walnut wall racks ship nationwide.</p></div>
+</div></section>
+
 <section style="padding-top:0"><div class="wrap"><div class="final">
 <h2>Your entryway deserves better than a plastic hook strip.</h2>
 <p>Tell the shop which rack fits your wall — or bring the commission you have been picturing. Replies come from the maker, personally.</p>
@@ -190,7 +212,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <footer><div class="wrap">
 <span>© Western Berks Woodworks · Robesonia, Berks County, PA</span>
 <span>Handmade walnut wall racks · Custom furniture · Functional artisanal decor</span>
-<span><a href="https://western-berks-woodworks.netlify.app/">western-berks-woodworks.netlify.app</a></span>
+<span>Main site · cbinkley54.github.io/western-berks-woodworks</span>
 </div></footer>
 </body>
 </html>

@@ -2,8 +2,7 @@
 
 **Handmade solid walnut wall racks and custom functional artisanal furniture, built in Robesonia, Berks County, Pennsylvania.**
 
-🌐 Live page: https://cbinkley54.github.io/western-berks-woodworks/
-🛠 Main site: https://western-berks-woodworks.netlify.app/
+🌐 Main site: https://cbinkley54.github.io/western-berks-woodworks/
 
 ## The Wall Rack Collection
 
